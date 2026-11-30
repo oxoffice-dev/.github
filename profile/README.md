@@ -2,9 +2,9 @@
 
 <img src="https://raw.githubusercontent.com/oxoffice-dev/oxoffice/main/assets/logo.svg" alt="oxoffice logo" width="112">
 
-### Word and PowerPoint files in pure Rust
+### Word, PowerPoint and Excel files in pure Rust
 
-Read, write, edit, compare and render `.docx` and `.pptx`, from Rust, the command line or Python.
+Read, write, edit, compare and render `.docx`, `.pptx` and `.xlsx`, from Rust, the command line or Python.
 No Office, no LibreOffice, no conversion service.
 
 </div>
@@ -12,7 +12,7 @@ No Office, no LibreOffice, no conversion service.
 | Repository | What |
 | --- | --- |
 | [oxoffice](https://github.com/oxoffice-dev/oxoffice) | the library: Rust crates, the `oxoffice` command line and the `oxoffice` Python package |
-| [oxoffice-skills](https://github.com/oxoffice-dev/oxoffice-skills) | Word and PowerPoint skills for AI agents, built on oxoffice |
+| [oxoffice-skills](https://github.com/oxoffice-dev/oxoffice-skills) | Word, PowerPoint and Excel skills for AI agents, built on oxoffice |
 
 ```bash
 curl -fsSL https://github.com/oxoffice-dev/oxoffice/releases/latest/download/install.sh | sh
